@@ -37,7 +37,6 @@ platform :ios do
       build_number: ENV['BUILDNUMBER']
     )
 
-
     #=================================================
     # Set Situm´s code signing settings
     # ================================================
