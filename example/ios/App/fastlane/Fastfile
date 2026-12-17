@@ -39,6 +39,17 @@ platform :ios do
 
 
     #=================================================
+    # Set Situm´s code signing settings
+    # ================================================
+    update_code_signing_settings(
+      use_automatic_signing: false,
+      path: "App.xcodeproj",
+      targets: ["App"],
+      code_sign_identity: "Apple Distribution",
+      profile_name: "DistributorOnline"
+    )
+
+    #=================================================
     # Build iOS Example RNSDK
     # ================================================
     build_app(
@@ -46,10 +57,7 @@ platform :ios do
       configuration: "Release",
       scheme: "App",
       export_method: "app-store",
-      xcargs: "CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=\"Apple Distribution\" PROVISIONING_PROFILE_SPECIFIER=\"DistributorOnline\"",
       export_options: {
-          signingStyle: "manual",
-          teamID: ENV['appleDevTeamId'],
           provisioningProfiles: {
               "com.situm.capacitorexample" => "DistributorOnline"
             },
