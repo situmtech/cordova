@@ -89,7 +89,7 @@
             <config>
             </config>
             <pods use-frameworks="false">
-                <pod name="SitumSDK" spec="~> 3.43.0" nospm="true" />
+                <pod name="SitumSDK" spec="~> 3.44.0" nospm="true" />
             </pods>
         </podspec>
 
