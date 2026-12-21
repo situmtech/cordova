@@ -44,12 +44,9 @@ platform :ios do
       use_automatic_signing: false,
       path: "App.xcodeproj",
       targets: ["App"],
-      team_id: ENV['appleDevTeamId'],
-      code_sign_identity: "Apple Development",   # o "Apple Distribution"
-      profile_name: "Situm Cordova SDK Example",
-      bundle_identifier: "com.situm.capacitorexample"
+      code_sign_identity: "Apple Distribution",
+      profile_name: "DistributorOnline"
     )
-
 
     #=================================================
     # Build iOS Example RNSDK
@@ -60,8 +57,6 @@ platform :ios do
       scheme: "App",
       export_method: "app-store",
       export_options: {
-          signingStyle: "manual",
-          teamID: ENV['appleDevTeamId'],
           provisioningProfiles: {
               "com.situm.capacitorexample" => "DistributorOnline"
             },
